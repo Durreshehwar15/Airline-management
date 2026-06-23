@@ -1,0 +1,65 @@
+/* Header Styles */
+header {
+  background-color: #00B4D8;
+  color: #fff;
+  padding: 10px 0;
+  text-align: center;
+}
+
+/* Center-align the navigation menu items */
+nav {
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #023E8A;
+  font-weight: bold;
+}
+
+/* Footer Styles */
+#footer {
+  background-color: #00B4D8;
+  color: #051094;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.social-media img {
+  width: 30px;
+  height: 30px;
+  margin: 0 10px;
+}
+
+/* Additional Styles for Headers and Paragraphs */
+h1 {
+  text-align: center;
+  color: #0072bc; /* Choose a different text color */
+  padding: 20px 0;
+  margin: 0;
+  font-size: 24px;
+}
+
+h2 {
+  color: #0072bc; /* Choose a different text color */
+  padding: 20px 0;
+  margin: 0;
+  font-size: 24px;
+}
+
+p {
+  color: #0072bc; /* Choose a different text color */
+  padding: 20px 0;
+  margin: 0;
+  font-size: 16px; /* You may want to reduce the font size for paragraphs */
+}

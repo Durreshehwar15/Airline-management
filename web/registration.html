@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+        <title>ONLINE BOOKING</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="newcss.css" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+        <div>
+             <form method="post" action="login">
+        <h1>Airline Information Management</h1>
+        <style>
+        body {
+            background-image: url('images/4.jpg'); /* Replace with the path to your image */
+            background-size: cover; /* Adjust to your preference */
+            background-repeat: no-repeat; /* Adjust to your preference */
+            /* Other background properties can be added as needed */
+        }
+    </style>
+        
+            Airline Id:
+            <input type="text" name="airline_id" size="30">
+            <br><br>
+            name:
+            <input type="text"  name="name" size="30">
+            <br><br>
+            country:
+            <input type="text" name="country" size="30">
+            <br><br>
+            rating:
+            <input type="text" name="rating" size="30">
+            <br><br>
+            website
+            <input type="text" name="website" size="30">
+            <br><br>
+   <div class="button-container">
+                <a href="ViewAirlinesServlet" class="view-link">View Airlines</a>
+                <button type="submit" name="action" value="insert">Submit</button>
+                <button type="submit" name="action" value="view">View</button>
+                <button type="submit" name="action" value="update">Update</button>
+                <button type="submit" name="action" value="delete">Delete</button>
+                 <input type="reset" value="reset">
+            </div>
+           </form>
+        </div>
+    </body>
+</html>

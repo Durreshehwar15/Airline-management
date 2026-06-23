@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="login.css" rel="stylesheet" type="text/css"/>
+    <title>Login</title> 
+</head>
+<body>
+    <div class="container">
+        <h2>Login</h2>
+        <form action="Loginuser" method="post">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+            
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            
+             <label for="email">Email:</label>
+           <input type="email" name="email" required><br><br>
+            
+             <div class="button-container">
+                <a href="Viewusers" class="view-link">View users</a>
+                <button type="submit" name="action" value="insert">Login</button>
+                <button type="submit" name="action" value="update">Update</button>
+                <button type="submit" name="action" value="delete">Delete</button>
+                 <input type="reset" value="reset">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

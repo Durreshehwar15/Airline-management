@@ -1,0 +1,85 @@
+/* Apply a basic reset to remove default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style the body */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('images/4.jpg');
+    background-color: #f4f4f4;
+}
+
+/* Style the container */
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Style form input fields */
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Style form buttons */
+.button-container {
+    text-align: center;
+}
+
+button[type="submit"],
+input[type="reset"] {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    background-color: #007BFF;
+    color: #fff;
+}
+
+button[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #0056b3;
+}
+
+/* Style the "View users" link */
+.view-link {
+    display: inline-block;
+    margin-right: 10px;
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+}
+
+/* Style "Update" button */
+button[name="action"][value="update"] {
+    background-color: #28a745;
+}
+
+button[name="action"][value="update"]:hover {
+    background-color: #218838;
+}
+
+/* Style "Delete" button */
+button[name="action"][value="delete"] {
+    background-color: #dc3545;
+}
+
+button[name="action"][value="delete"]:hover {
+    background-color: #c82333;
+}

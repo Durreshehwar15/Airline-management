@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+          <title>Flight Booking</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="booking.css" rel="stylesheet" type="text/css"/>
+    </head>
+    <body> 
+    <h1>Flight Booking</h1>
+    <form method="post" action="flightbooking">
+   
+        <label for="flight_id">Flight ID:</label>
+        <input type="text" name="flight_id" required><br><br>
+         
+        <label for="flight_id">Airline ID:</label>
+        <input type="text" name="airline_id" required><br><br>
+        
+        <label for="flight_id">Flight Number:</label>
+        <input type="text" name="flight_number" required><br><br>
+        
+         <label for="passenger_id">Departure City:</label>
+        <input type="text" name="departure_city" required><br><br>
+        
+         <label for="passenger_id">Arrival City:</label>
+        <input type="text" name="arrival_city" required><br><br>
+        
+        <label for="passenger_id">Departure Time:</label>
+        <input type="text" name="departure_time" required><br><br>
+        
+        <label for="passenger_id">Arrival Time:</label>
+        <input type="text" name="arrival_time" required><br><br>
+        
+        <label for="passenger_id">Price:</label>
+        <input type="text" name="price" required><br><br>
+        
+        <label for="passenger_id">Passenger ID:</label>
+        <input type="text" name="passenger_id" required><br><br>
+
+        <label for="seat_class">Seat Class:</label>
+        <select name="seat_class">
+            <option value="economy">Economy</option>
+            <option value="business">Business</option>
+            <option value="first_class">First Class</option>
+        </select><br><br>
+
+        <div class="button-container">
+                <a href="viewflight" class="view-link">View Flights</a>
+
+                <button type="submit" name="action" value="insert">Submit</button>
+                <button type="submit" name="action" value="view">View</button>
+                <button type="submit" name="action" value="update">Update</button>
+                <button type="submit" name="action" value="delete">Delete</button>
+                 <input type="reset" value="reset">
+            </div>
+    </form>
+
+    <h2>Passenger Information</h2>
+    
+        <form method="post" action="PassengerInformation">
+        <label for="passenger_id">Passenger ID:</label>
+        <input type="text" name="passenger_id" required><br><br>
+
+        <label for="first_name">First Name:</label>
+        <input type="text" name="first_name" required><br><br>
+
+        <label for="last_name">Last Name:</label>
+        <input type="text" name="last_name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" required><br><br>
+
+        <label for="phone_number">Phone Number:</label>
+        <input type="tel" name="phone_number" required><br><br>
+
+          <div class="button-container">
+                <a href="ViewPassenger" class="view-link">View Passenger</a>
+                <button type="submit" name="action" value="insert">Submit</button>
+                <button type="submit" name="action" value="view">View</button>
+                <button type="submit" name="action" value="update">Update</button>
+                <button type="submit" name="action" value="delete">Delete</button>
+                 <input type="reset" value="reset">
+            </div>
+    </form>
+
+
+    </body>
+</html>
